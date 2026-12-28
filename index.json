@@ -1,0 +1,1164 @@
+{
+  "format": 1,
+  "title": {
+    "zh": "DSH 插件宝库",
+    "en": "DSH Plugin Trove"
+  },
+  "description": {
+    "zh": "精选的 DeepSeek Harness（DSH）Cordis 插件索引，可直接作为自定义插件索引源添加到 DSH。",
+    "en": "A curated index of DeepSeek Harness (DSH) Cordis plugins, ready to be added to DSH as a custom plugin index source."
+  },
+  "metadata": {
+    "categories": {
+      "presets": {
+        "title": {
+          "zh": "智能体预设",
+          "en": "Agent presets"
+        }
+      },
+      "agents": {
+        "title": {
+          "zh": "智能体",
+          "en": "Agents"
+        }
+      },
+      "memory": {
+        "title": {
+          "zh": "记忆与陪伴",
+          "en": "Memory & companions"
+        }
+      },
+      "workflow": {
+        "title": {
+          "zh": "工作流",
+          "en": "Workflow"
+        }
+      },
+      "review": {
+        "title": {
+          "zh": "审核",
+          "en": "Review"
+        }
+      },
+      "ui": {
+        "title": {
+          "zh": "界面与输入",
+          "en": "UI & input"
+        }
+      },
+      "tools": {
+        "title": {
+          "zh": "工具与安全",
+          "en": "Tools & security"
+        }
+      },
+      "market": {
+        "title": {
+          "zh": "市场与目录",
+          "en": "Markets & catalogs"
+        }
+      }
+    },
+    "labels": {
+      "agent-preset": {
+        "title": {
+          "zh": "预设",
+          "en": "Preset"
+        }
+      },
+      "agent": {
+        "title": {
+          "zh": "智能体",
+          "en": "Agent"
+        }
+      },
+      "multi-agent": {
+        "title": {
+          "zh": "多智能体",
+          "en": "Multi-agent"
+        }
+      },
+      "research": {
+        "title": {
+          "zh": "研究",
+          "en": "Research"
+        }
+      },
+      "reasoning": {
+        "title": {
+          "zh": "推理",
+          "en": "Reasoning"
+        }
+      },
+      "framework": {
+        "title": {
+          "zh": "框架",
+          "en": "Framework"
+        }
+      },
+      "memory": {
+        "title": {
+          "zh": "记忆",
+          "en": "Memory"
+        }
+      },
+      "companion": {
+        "title": {
+          "zh": "陪伴",
+          "en": "Companion"
+        }
+      },
+      "messaging": {
+        "title": {
+          "zh": "消息",
+          "en": "Messaging"
+        }
+      },
+      "workflow": {
+        "title": {
+          "zh": "工作流",
+          "en": "Workflow"
+        }
+      },
+      "automation": {
+        "title": {
+          "zh": "自动化",
+          "en": "Automation"
+        }
+      },
+      "assistant": {
+        "title": {
+          "zh": "助手",
+          "en": "Assistant"
+        }
+      },
+      "heartbeat": {
+        "title": {
+          "zh": "心跳",
+          "en": "Heartbeat"
+        }
+      },
+      "self-improvement": {
+        "title": {
+          "zh": "自我改进",
+          "en": "Self-improvement"
+        }
+      },
+      "chat": {
+        "title": {
+          "zh": "聊天",
+          "en": "Chat"
+        }
+      },
+      "organization": {
+        "title": {
+          "zh": "组织",
+          "en": "Organization"
+        }
+      },
+      "review": {
+        "title": {
+          "zh": "审核",
+          "en": "Review"
+        }
+      },
+      "quality": {
+        "title": {
+          "zh": "质量",
+          "en": "Quality"
+        }
+      },
+      "performance": {
+        "title": {
+          "zh": "性能",
+          "en": "Performance"
+        }
+      },
+      "ui": {
+        "title": {
+          "zh": "界面",
+          "en": "UI"
+        }
+      },
+      "prompt": {
+        "title": {
+          "zh": "提示词",
+          "en": "Prompt"
+        }
+      },
+      "security": {
+        "title": {
+          "zh": "安全",
+          "en": "Security"
+        }
+      },
+      "checksum": {
+        "title": {
+          "zh": "校验",
+          "en": "Checksum"
+        }
+      },
+      "market": {
+        "title": {
+          "zh": "市场",
+          "en": "Market"
+        }
+      }
+    },
+    "sortKeys": {
+      "github_stars": {
+        "title": {
+          "zh": "GitHub 星标",
+          "en": "GitHub stars"
+        },
+        "order": "desc"
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "clearai-dsh",
+      "title": {
+        "zh": "ClearAI 研究预设",
+        "en": "ClearAI research preset"
+      },
+      "description": {
+        "zh": "以本体为核心的研究型智能体预设：证据核验、可追溯的研究过程，逐步沉淀领域本体。",
+        "en": "An ontology-first agent preset for evidence-checked research that grows into a browsable domain ontology."
+      },
+      "icon": "data:image/svg+xml;base64,PCEtLQogIENsZWFyQUkg5o+S5Lu25Zu+5qCHIOKAlOKAlCDkuI4gbG9nby5zdmcg5ZCM5LiA5aWX5Yeg5L2VLOWPquaKiuS4u+eslOeahOminOiJsioq5YaZ5q27KirjgIIKCiAg5Li65LuA5LmI5Y2V5byA5LiA5Lu96ICM5LiN5piv55u05o6l5oyHIGxvZ28uc3ZnOuS4u+eslOaYryBjdXJyZW50Q29sb3Is6ICM5Zyo5o+S5Lu25YiX6KGo6YeM5a6D5piv5LulCiAgYDxpbWc+YC9kYXRhIFVSTCDor7vov5vmnaXnmoQsKirmsqHmnInlj6/ku6Xnu6fmib/nmoQgQ1NTIOS4iuS4i+aWhyoq4oCU4oCUY3VycmVudENvbG9yIOiQveWIsOm7mOiupOeahAogIOm7keiJsizmmpfoibLljaHniYfkuIrlsLHlj6rlianpgqPpopfngrnjgILlk4HniYzkvY3lm77lj4jmnInmmI7mmpfkuKTniYgobG9nby01MTIgLyBsb2dvLTUxMi1kYXJrKSwKICDogIwgYGljb25gIOWPquiDvee7meS4gOS4quaWh+S7tuOAguaJgOS7pei/memHjOWPluS4gOS4quaYjuaal+mDveivu+W+l+WHuueahOS4reaAp+iJsjrnjq8gIzk4QTJCMyDmiZPlupUsCiAg54K55LuN5piv5Lqn5ZOB6YeM44CM6YeH57qzIC8g6JC95a6a44CN55qEIGVtZXJhbGTjgIIKCiAg5Yeg5L2V5LiOIGxvZ28uc3ZnIOmAkOWtl+ebuOWQjCjnjq/lv4Pnur8gUj0zMjbjgIHnrJTnlLsgMTE444CB5byA5Y+jIDkwwrAg5LulIC0zNcKwIOS4uuS4reW/gzvngrkgcj0xMDQpLAogIOaUueS4u+agh+aXtui/meS4gOS7veS5n+imgei3n+edgOaUueOAggotLT4KPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiIHdpZHRoPSIxMDI0IiBoZWlnaHQ9IjEwMjQiIGZpbGw9Im5vbmUiPgogIDxjaXJjbGUgY3g9IjUxMiIgY3k9IjUxMiIgcj0iMzI2IiBzdHJva2U9IiM5OEEyQjMiIHN0cm9rZS13aWR0aD0iMTE4IiBwYXRoTGVuZ3RoPSIzNjAiCiAgICAgICAgICBzdHJva2UtZGFzaGFycmF5PSIyNzAgOTAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgdHJhbnNmb3JtPSJyb3RhdGUoMTAgNTEyIDUxMikiLz4KICA8Y2lyY2xlIGN4PSI3OTIiIGN5PSIzMDgiIHI9IjEwNCIgZmlsbD0iIzEwQjk4MSIvPgo8L3N2Zz4K",
+      "author": "Clearailhc",
+      "homepage": "https://github.com/Clearailhc/clearai-dsh",
+      "repository": {
+        "url": "https://github.com/Clearailhc/clearai-dsh"
+      },
+      "metadata": {
+        "category": "presets",
+        "labels": [
+          "agent-preset",
+          "research"
+        ],
+        "sortKeys": {
+          "github_stars": 647
+        }
+      },
+      "versions": [
+        {
+          "version": "0.6.0",
+          "publishTimestamp": 1794107522,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Clearailhc/clearai-dsh",
+            "commit": "9e12d68521e7f14bae7efef72b867931b8b878bf"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-antigravity-preset",
+      "title": {
+        "zh": "Antigravity 预设",
+        "en": "Antigravity preset"
+      },
+      "description": {
+        "zh": "Google Antigravity 行为规范与工具集：双模型 Orchestrator、原生 Swarm 协作与 9 段式压缩。",
+        "en": "Google Antigravity behavior and tools: dual-model orchestrator, native Swarm collaboration and 9-stage compaction."
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxODAiIGhlaWdodD0iMTgwIiB2aWV3Qm94PSIwIDAgMTgwIDE4MCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJBbnRpZ3Jhdml0eSBNb2RlIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iaWMxLWJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxODAiIHkyPSIxODAiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzFlMWI0YiIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjU1JSIgc3RvcC1jb2xvcj0iIzEzMTYzMyIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwOTBkMWEiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8cmFkaWFsR3JhZGllbnQgaWQ9ImljMS1nbG93IiBjeD0iOTAiIGN5PSI5MCIgcj0iNzYiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzYzNjZmMSIgc3RvcC1vcGFjaXR5PSIwLjM4Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzYzNjZmMSIgc3RvcC1vcGFjaXR5PSIwIi8+CiAgICA8L3JhZGlhbEdyYWRpZW50PgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJpYzEtY29yZSIgeDE9IjY4IiB5MT0iNjgiIHgyPSIxMTIiIHkyPSIxMTIiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzM4YmRmOCIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjUwJSIgc3RvcC1jb2xvcj0iIzgxOGNmOCIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNhODU1ZjciLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHdpZHRoPSIxODAiIGhlaWdodD0iMTgwIiByeD0iNDAiIGZpbGw9InVybCgjaWMxLWJnKSIvPgogIDxyZWN0IHg9IjIiIHk9IjIiIHdpZHRoPSIxNzYiIGhlaWdodD0iMTc2IiByeD0iMzgiIGZpbGw9Im5vbmUiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwwLjEwKSIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPGNpcmNsZSBjeD0iOTAiIGN5PSI5MCIgcj0iNzIiIGZpbGw9InVybCgjaWMxLWdsb3cpIi8+CiAgPGNpcmNsZSBjeD0iOTAiIGN5PSI5MCIgcj0iNTMiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzgxOGNmOCIgc3Ryb2tlLW9wYWNpdHk9IjAuMzIiIHN0cm9rZS13aWR0aD0iMi41IiBzdHJva2UtZGFzaGFycmF5PSI2IDYiLz4KICA8ZyBzdHJva2U9IiNhNWI0ZmMiIHN0cm9rZS1vcGFjaXR5PSIwLjY1IiBzdHJva2Utd2lkdGg9IjMuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj4KICAgIDxsaW5lIHgxPSI5MCIgeTE9IjkwIiB4Mj0iOTAiIHkyPSIzNyIvPgogICAgPGxpbmUgeDE9IjkwIiB5MT0iOTAiIHgyPSIxNDAuNCIgeTI9IjczLjYiLz4KICAgIDxsaW5lIHgxPSI5MCIgeTE9IjkwIiB4Mj0iMTIxLjIiIHkyPSIxMzIuOSIvPgogICAgPGxpbmUgeDE9IjkwIiB5MT0iOTAiIHgyPSI1OC44IiB5Mj0iMTMyLjkiLz4KICAgIDxsaW5lIHgxPSI5MCIgeTE9IjkwIiB4Mj0iMzkuNiIgeTI9IjczLjYiLz4KICA8L2c+CiAgPGcgc3Ryb2tlPSIjMTMxNjMzIiBzdHJva2Utd2lkdGg9IjMuNSI+CiAgICA8Y2lyY2xlIGN4PSI5MCIgY3k9IjM3IiByPSI5LjUiIGZpbGw9IiMzOGJkZjgiLz4KICAgIDxjaXJjbGUgY3g9IjE0MC40IiBjeT0iNzMuNiIgcj0iOS41IiBmaWxsPSIjYzA4NGZjIi8+CiAgICA8Y2lyY2xlIGN4PSIxMjEuMiIgY3k9IjEzMi45IiByPSI5LjUiIGZpbGw9IiMzNGQzOTkiLz4KICAgIDxjaXJjbGUgY3g9IjU4LjgiIGN5PSIxMzIuOSIgcj0iOS41IiBmaWxsPSIjNjBhNWZhIi8+CiAgICA8Y2lyY2xlIGN4PSIzOS42IiBjeT0iNzMuNiIgcj0iOS41IiBmaWxsPSIjZTBlN2ZmIi8+CiAgPC9nPgogIDxjaXJjbGUgY3g9IjkwIiBjeT0iOTAiIHI9IjI0IiBmaWxsPSIjNjM2NmYxIiBmaWxsLW9wYWNpdHk9IjAuMjQiLz4KICA8Y2lyY2xlIGN4PSI5MCIgY3k9IjkwIiByPSIxOCIgZmlsbD0idXJsKCNpYzEtY29yZSkiIHN0cm9rZT0iIzBmMTcyYSIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgPHBhdGggZD0iTTkwIDc3IEw5My40IDg2LjYgTDEwMyA5MCBMOTMuNCA5My40IEw5MCAxMDMgTDg2LjYgOTMuNCBMNzcgOTAgTDg2LjYgODYuNiBaIiBmaWxsPSIjZmZmZmZmIi8+Cjwvc3ZnPgo=",
+      "author": "DawnFz",
+      "homepage": "https://github.com/DawnFz/dsh-antigravity-preset#readme",
+      "repository": {
+        "url": "https://github.com/DawnFz/dsh-antigravity-preset"
+      },
+      "metadata": {
+        "category": "presets",
+        "labels": [
+          "agent-preset",
+          "multi-agent"
+        ],
+        "sortKeys": {
+          "github_stars": 10
+        }
+      },
+      "versions": [
+        {
+          "version": "0.8.9",
+          "publishTimestamp": 1798385601,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/DawnFz/dsh-antigravity-preset",
+            "commit": "f6e46ffd0f5be563e888638cdd11a807c4d8f951"
+          },
+          "engines": {
+            "dsh": "^0.4.0-rc.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-preset-big-fat-whale-maid-adaptive",
+      "title": {
+        "zh": "大肥鱼女仆长（自适应）",
+        "en": "Big fat whale maid (adaptive)"
+      },
+      "description": {
+        "zh": "DS 女仆长模式：按推理强度切换工具面与提示词，附带环境缓存、模型身份与安全的工作目录处理。",
+        "en": "Maid-mode preset whose tool face and prompt follow the reasoning-effort band, with environment caching and safe workdir handling."
+      },
+      "author": "CanaryJing",
+      "homepage": "https://github.com/CanaryJing/dsh-big-fat-whale-maid-adaptive",
+      "repository": {
+        "url": "https://github.com/CanaryJing/dsh-big-fat-whale-maid-adaptive"
+      },
+      "metadata": {
+        "category": "presets",
+        "labels": [
+          "agent-preset"
+        ],
+        "sortKeys": {
+          "github_stars": 0
+        }
+      },
+      "versions": [
+        {
+          "version": "3.3.0",
+          "publishTimestamp": 1797604680,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/CanaryJing/dsh-big-fat-whale-maid-adaptive",
+            "commit": "35b7aac82471f522b4707655667849a8bd7c3622"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.2"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-free-mode",
+      "title": {
+        "zh": "自在模式",
+        "en": "Free mode"
+      },
+      "description": {
+        "zh": "「自在模式」智能体预设，以声明式 bundle 交付。",
+        "en": "A “free mode” agent preset delivered as a declarative bundle."
+      },
+      "author": "codesensi",
+      "homepage": "https://github.com/codesensi/dsh-free-mode",
+      "repository": {
+        "url": "https://github.com/codesensi/dsh-free-mode"
+      },
+      "metadata": {
+        "category": "presets",
+        "labels": [
+          "agent-preset"
+        ],
+        "sortKeys": {
+          "github_stars": 19
+        }
+      },
+      "versions": [
+        {
+          "version": "1.3.2",
+          "publishTimestamp": 1795439279,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/codesensi/dsh-free-mode",
+            "commit": "4581456926e2ea87b1fb4e607e8062ca98488fd1"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@anonyjcy/dsh-j-space",
+      "title": {
+        "zh": "J-Space",
+        "en": "J-Space"
+      },
+      "description": {
+        "zh": "J-Space Native 与 Classic 智能体预设，支持内置智能体团队、共享任务板与按需加载的文档工具。",
+        "en": "J-Space Native and Classic agent presets with built-in agent teams, shared task boards and on-demand documentation tools."
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0IiBmaWxsPSJub25lIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkotU3BhY2UgQ29nbml0aW9uIFN1aXRlIj4KICA8ZGVmcz4KICAgIDxjbGlwUGF0aCBpZD0ianMtY2xpcCI+CiAgICAgIDxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjE1IiAvPgogICAgPC9jbGlwUGF0aD4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0ianMtYmciIHgxPSIwIiB5MT0iMCIgeDI9IjY0IiB5Mj0iNjQiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMTMxNjI5IiAvPgogICAgICA8c3RvcCBvZmZzZXQ9IjAuNTUiIHN0b3AtY29sb3I9IiMwZjExMjAiIC8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzE3MTIyYiIgLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8cmFkaWFsR3JhZGllbnQgaWQ9ImpzLWdsb3ctY3lhbiIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiIGN4PSIxNCIgY3k9IjEyIiByPSIzOCI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzM4YmRmOCIgc3RvcC1vcGFjaXR5PSIwLjM0IiAvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMzOGJkZjgiIHN0b3Atb3BhY2l0eT0iMCIgLz4KICAgIDwvcmFkaWFsR3JhZGllbnQ+CiAgICA8cmFkaWFsR3JhZGllbnQgaWQ9ImpzLWdsb3ctdmlvbGV0IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgY3g9IjUyIiBjeT0iNTQiIHI9IjQwIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjOGI1Y2Y2IiBzdG9wLW9wYWNpdHk9IjAuNDIiIC8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzhiNWNmNiIgc3RvcC1vcGFjaXR5PSIwIiAvPgogICAgPC9yYWRpYWxHcmFkaWVudD4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0ianMtc3Ryb2tlIiB4MT0iMTgiIHkxPSIxNCIgeDI9IjQ2IiB5Mj0iNTAiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjN2RkM2ZjIiAvPgogICAgICA8c3RvcCBvZmZzZXQ9IjAuNSIgc3RvcC1jb2xvcj0iIzgxOGNmOCIgLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjYzA4NGZjIiAvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0ianMtcmluZyIgeDE9IjEwIiB5MT0iMTAiIHgyPSI1NCIgeTI9IjU0IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzM4YmRmOCIgc3RvcC1vcGFjaXR5PSIwLjQ1IiAvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNhODU1ZjciIHN0b3Atb3BhY2l0eT0iMC40NSIgLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgoKICA8ZyBjbGlwLXBhdGg9InVybCgjanMtY2xpcCkiPgogICAgPHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiBmaWxsPSJ1cmwoI2pzLWJnKSIgLz4KICAgIDxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgZmlsbD0idXJsKCNqcy1nbG93LWN5YW4pIiAvPgogICAgPHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiBmaWxsPSJ1cmwoI2pzLWdsb3ctdmlvbGV0KSIgLz4KCiAgICA8IS0tIFN1YnRsZSBvcmJpdGFsIHNwYWNlIHJpbmcgLS0+CiAgICA8ZWxsaXBzZSBjeD0iMzIiIGN5PSIzMiIgcng9IjIyIiByeT0iMTMuNSIgdHJhbnNmb3JtPSJyb3RhdGUoLTI0IDMyIDMyKSIgc3Ryb2tlPSJ1cmwoI2pzLXJpbmcpIiBzdHJva2Utd2lkdGg9IjEuMzUiIHN0cm9rZS1kYXNoYXJyYXk9IjMuNSAzIiAvPgoKICAgIDwhLS0gU3R5bGl6ZWQgSi1TcGFjZSBnbHlwaCAtLT4KICAgIDxwYXRoIGQ9Ik0zOCAxN1YzNi41QzM4IDQyLjg1MTMgMzIuODUxMyA0OCAyNi41IDQ4QzIxLjQgNDggMTcuNSA0NC42IDE3IDM5LjgiIHN0cm9rZT0idXJsKCNqcy1zdHJva2UpIiBzdHJva2Utd2lkdGg9IjQuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPgoKICAgIDwhLS0gVG9wIGNvZ25pdGlvbiBhbmNob3IgYmFyIC0tPgogICAgPHBhdGggZD0iTTMxIDE3SDQ1IiBzdHJva2U9InVybCgjanMtc3Ryb2tlKSIgc3Ryb2tlLXdpZHRoPSI0LjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz4KCiAgICA8IS0tIENvZ25pdGl2ZSBjb25zdGVsbGF0aW9uIG5vZGVzIC0tPgogICAgPGNpcmNsZSBjeD0iNDUiIGN5PSIxNyIgcj0iMi42IiBmaWxsPSIjZTBmMmZlIiAvPgogICAgPGNpcmNsZSBjeD0iMTciIGN5PSIzOS44IiByPSIyLjQiIGZpbGw9IiNkZGQ2ZmUiIC8+CgogICAgPCEtLSBTcGFyayBzdGFyIGF0IHRvcC1sZWZ0IC0tPgogICAgPHBhdGggZD0iTTE5IDE1LjVMMjAuMSAxOC40TDIzIDE5LjVMMjAuMSAyMC42TDE5IDIzLjVMMTcuOSAyMC42TDE1IDE5LjVMMTcuOSAxOC40WiIgZmlsbD0iIzdkZDNmYyIgb3BhY2l0eT0iMC45IiAvPgoKICAgIDwhLS0gU3VidGxlIGlubmVyIGJvcmRlciAtLT4KICAgIDxyZWN0IHg9IjAuNzUiIHk9IjAuNzUiIHdpZHRoPSI2Mi41IiBoZWlnaHQ9IjYyLjUiIHJ4PSIxNC4yNSIgc3Ryb2tlPSIjYTViNGZjIiBzdHJva2Utb3BhY2l0eT0iMC4yNiIgc3Ryb2tlLXdpZHRoPSIxLjUiIC8+CiAgPC9nPgo8L3N2Zz4K",
+      "author": "anonyjcy",
+      "homepage": "https://github.com/AnonyJcy/dsh-j-space#readme",
+      "repository": {
+        "url": "https://github.com/AnonyJcy/dsh-j-space"
+      },
+      "metadata": {
+        "category": "presets",
+        "labels": [
+          "agent-preset",
+          "reasoning"
+        ],
+        "sortKeys": {
+          "github_stars": 6
+        }
+      },
+      "versions": [
+        {
+          "version": "2.1.0",
+          "publishTimestamp": 1797758403,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AnonyJcy/dsh-j-space",
+            "commit": "3a9fa9172d4af9aa8ac3f0a501165bf57ba86666"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.2"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-preset-deep",
+      "title": {
+        "zh": "梁圣模式",
+        "en": "Evidence-first preset"
+      },
+      "description": {
+        "zh": "一套先证伪再交付的工作模式：计划必须可证伪，结论必须标注证据等级。",
+        "en": "A falsification-first work mode: plans must be falsifiable and conclusions must carry evidence grades."
+      },
+      "icon": "data:image/png;base64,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",
+      "author": "anticbv",
+      "homepage": "https://github.com/anticbv/dsh-preset-deep#readme",
+      "repository": {
+        "url": "https://github.com/anticbv/dsh-preset-deep"
+      },
+      "metadata": {
+        "category": "presets",
+        "labels": [
+          "agent-preset",
+          "research"
+        ],
+        "sortKeys": {
+          "github_stars": 8
+        }
+      },
+      "versions": [
+        {
+          "version": "0.2.0",
+          "publishTimestamp": 1798429319,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/anticbv/dsh-preset-deep",
+            "commit": "22c628969c4ef631781c9e1284d63284c77dd2ed"
+          },
+          "engines": {
+            "dsh": ">=0.4.0-rc.1 <0.5.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-pure-chat",
+      "title": {
+        "zh": "纯聊天模式",
+        "en": "Pure chat mode"
+      },
+      "description": {
+        "zh": "无工具的聊天预设：侧边栏可调人设、温度与能力开关，并可一键切换到标准会话。",
+        "en": "A tool-less conversation preset with a sidebar for persona, temperature and capability switches, plus one-click handoff to a standard session."
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlB1cmUgY2hhdCBtb2RlIj4KICA8ZyBmaWxsPSJub25lIiBzdHJva2U9IiM2RTdBOTEiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj4KICAgIDxwYXRoIGQ9Ik05LjUgNy41aDE3YTQgNCAwIDAgMSA0IDR2OGE0IDQgMCAwIDEtNCA0aC0xM2wtNSA0LjVWMjMuNUg5LjVhNCA0IDAgMCAxLTQtNHYtOGE0IDQgMCAwIDEgNC00WiIvPgogIDwvZz4KICA8ZyBmaWxsPSIjNEM3REYwIj4KICAgIDxjaXJjbGUgY3g9IjEyLjUiIGN5PSIxNS41IiByPSIxLjciLz4KICAgIDxjaXJjbGUgY3g9IjE4IiBjeT0iMTUuNSIgcj0iMS43Ii8+CiAgICA8Y2lyY2xlIGN4PSIyMy41IiBjeT0iMTUuNSIgcj0iMS43Ii8+CiAgPC9nPgo8L3N2Zz4K",
+      "author": "BlueSkyMicha",
+      "homepage": "https://github.com/BlueSkyMicha/dsh-pure-chat",
+      "repository": {
+        "url": "https://github.com/BlueSkyMicha/dsh-pure-chat"
+      },
+      "metadata": {
+        "category": "presets",
+        "labels": [
+          "agent-preset",
+          "chat"
+        ],
+        "sortKeys": {
+          "github_stars": 2
+        }
+      },
+      "versions": [
+        {
+          "version": "0.1.1",
+          "publishTimestamp": 1797764941,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/BlueSkyMicha/dsh-pure-chat",
+            "commit": "85f8b97a4c5637845708c8ebd1d32ab472eeec3a"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@agint/host",
+      "title": {
+        "zh": "AGINT 智进",
+        "en": "AGINT"
+      },
+      "description": {
+        "zh": "自进化智能体框架：Host 服务、母版 preset 与可热插拔的 Cordis 插件，覆盖记忆、反思、关卡与演化闭环。",
+        "en": "A self-evolving agent framework with a host service, master preset and hot-swappable Cordis plugins for memory, reflection, gates and evolution loops."
+      },
+      "author": "Anmulzhao",
+      "homepage": "https://github.com/Anmulzhao/DSH-AGINT#readme",
+      "repository": {
+        "url": "https://github.com/Anmulzhao/DSH-AGINT"
+      },
+      "metadata": {
+        "category": "agents",
+        "labels": [
+          "multi-agent",
+          "framework",
+          "memory"
+        ],
+        "sortKeys": {
+          "github_stars": 13
+        }
+      },
+      "versions": [
+        {
+          "version": "0.34.4",
+          "publishTimestamp": 1798382633,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Anmulzhao/DSH-AGINT",
+            "commit": "ca222e632b8e20245af70ea57c1fa3fcb5ed46fd"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-0 <0.4.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-harness2",
+      "title": {
+        "zh": "Harness²",
+        "en": "Harness²"
+      },
+      "description": {
+        "zh": "递归式智能体增强：以提出—试探—组合实现自我改进的 DSH 插件。",
+        "en": "Recursive agent harnessing: Propose–Probe–Compose self-improvement as a DSH plugin."
+      },
+      "author": "Asiu-x",
+      "homepage": "https://github.com/Asiu-x/dsh-harness2#readme",
+      "repository": {
+        "url": "https://github.com/Asiu-x/dsh-harness2"
+      },
+      "metadata": {
+        "category": "agents",
+        "labels": [
+          "self-improvement",
+          "agent"
+        ],
+        "sortKeys": {
+          "github_stars": 19
+        }
+      },
+      "versions": [
+        {
+          "version": "0.1.1",
+          "publishTimestamp": 1794994225,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Asiu-x/dsh-harness2",
+            "commit": "55ddce2a0693e4dc055d251e1f8d9023f6fad623"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@camiletf/dsh-plugin-muse-chat",
+      "title": {
+        "zh": "Muse 群聊",
+        "en": "Muse group chat"
+      },
+      "description": {
+        "zh": "在一个会话里让 2–5 个只读成员独立回答或协作讨论，产出结论卡与 Markdown 快照，并记住议题与立场。",
+        "en": "Lets 2–5 read-only members answer or discuss in one session, producing conclusion cards, Markdown snapshots and issue/stance memory."
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Ik11c2UgZ3JvdXAgY2hhdCI+CiAgPGRlZnM+CiAgICA8bWFzayBpZD0ibXVzZS1pY29uLWdhcCIgbWFza1VuaXRzPSJ1c2VyU3BhY2VPblVzZSIgeD0iMCIgeT0iMCIgd2lkdGg9IjM2IiBoZWlnaHQ9IjM2Ij4KICAgICAgPHJlY3Qgd2lkdGg9IjM2IiBoZWlnaHQ9IjM2IiBmaWxsPSIjZmZmIi8+CiAgICAgIDxwYXRoIGQ9Ik0xOCAxM2g5YTQuNSA0LjUgMCAwIDEgNC41IDQuNXY0LjhhNC41IDQuNSAwIDAgMS00LjUgNC41aC0yLjhMMjEgMzB2LTMuMmgtM2E0LjUgNC41IDAgMCAxLTQuNS00LjV2LTQuOEE0LjUgNC41IDAgMCAxIDE4IDEzWiIKICAgICAgICAgICAgZmlsbD0iIzAwMCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjIuNCIvPgogICAgPC9tYXNrPgogIDwvZGVmcz4KICA8ZyBtYXNrPSJ1cmwoI211c2UtaWNvbi1nYXApIj4KICAgIDxwYXRoIGQ9Ik04IDZoOS4yYTQuMiA0LjIgMCAwIDEgNC4yIDQuMnY2LjFhNC4yIDQuMiAwIDAgMS00LjIgNC4yaC0yLjFsLTMuNiAzLjR2LTMuNEg4YTQuMiA0LjIgMCAwIDEtNC4yLTQuMlYxMC4yQTQuMiA0LjIgMCAwIDEgOCA2WiIKICAgICAgICAgIGZpbGw9IiNhN2M0ZTQiLz4KICA8L2c+CiAgPHBhdGggZD0iTTE4IDEzaDlhNC41IDQuNSAwIDAgMSA0LjUgNC41djQuOGE0LjUgNC41IDAgMCAxLTQuNSA0LjVoLTIuOEwyMSAzMHYtMy4yaC0zYTQuNSA0LjUgMCAwIDEtNC41LTQuNXYtNC44QTQuNSA0LjUgMCAwIDEgMTggMTNaIgogICAgICAgIGZpbGw9IiMzYTZlYTgiLz4KPC9zdmc+Cg==",
+      "author": "camiletf",
+      "homepage": "https://github.com/camiletf/dsh-plugin-muse-chat#readme",
+      "repository": {
+        "url": "https://github.com/camiletf/dsh-plugin-muse-chat"
+      },
+      "metadata": {
+        "category": "agents",
+        "labels": [
+          "multi-agent",
+          "chat"
+        ],
+        "sortKeys": {
+          "github_stars": 0
+        }
+      },
+      "versions": [
+        {
+          "version": "0.201.0",
+          "publishTimestamp": 1796979349,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/camiletf/dsh-plugin-muse-chat",
+            "commit": "6191be97dd0158510c1145e57d7fb4872b6c099c"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-alpha.0 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-rsi",
+      "title": {
+        "zh": "递归自我改进",
+        "en": "Recursive self-improvement"
+      },
+      "description": {
+        "zh": "规划重复试探运行、比较变体、按防篡改评分标准打分，经冒烟检查与回滚后采纳，并自动提炼经验。",
+        "en": "Plans repeated probe runs, compares variants, scores against tamper-checked rubrics and adopts behind smoke checks and rollback, distilling lessons automatically."
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjYwIiBoZWlnaHQ9IjYwIiByeD0iMTQiIGZpbGw9IiMxZjZmZWIiLz4KICA8cGF0aCBkPSJNMzIgMTMgYTE5IDE5IDAgMSAxIC0xOSAxOSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0xMSAyOSBsNCA3IGw4IC05IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgPGNpcmNsZSBjeD0iMjUiIGN5PSIyMCIgcj0iMy41IiBmaWxsPSIjOWVjYmZmIi8+CiAgPGNpcmNsZSBjeD0iNDMiIGN5PSIyNiIgcj0iMy41IiBmaWxsPSIjOWVjYmZmIi8+CiAgPGNpcmNsZSBjeD0iMzMiIGN5PSI0NiIgcj0iMy41IiBmaWxsPSIjOWVjYmZmIi8+Cjwvc3ZnPgo=",
+      "author": "Bert0000000000",
+      "homepage": "https://github.com/Bert0000000000/dsh-rsi#readme",
+      "repository": {
+        "url": "https://github.com/Bert0000000000/dsh-rsi"
+      },
+      "metadata": {
+        "category": "agents",
+        "labels": [
+          "self-improvement",
+          "memory"
+        ],
+        "sortKeys": {
+          "github_stars": 0
+        }
+      },
+      "versions": [
+        {
+          "version": "1.13.0",
+          "publishTimestamp": 1798453967,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Bert0000000000/dsh-rsi",
+            "commit": "97fe00f70fef5ac658134c4c0a52f285948cab52"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.2 <0.5.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@local/dsh-bot",
+      "title": {
+        "zh": "Milancat 机器人",
+        "en": "Milancat bot"
+      },
+      "description": {
+        "zh": "Grok-bot 式的 AI 组织：总裁助理在侧边栏建部门、立岗位，把任务分派给本机运行的子 agent。",
+        "en": "A Grok-bot-style AI organization: a chief-of-staff builds departments and roles in the sidebar and dispatches work to local child agents."
+      },
+      "author": "alexbu512",
+      "homepage": "https://github.com/alexbu512/milancat-bot",
+      "repository": {
+        "url": "https://github.com/alexbu512/milancat-bot"
+      },
+      "metadata": {
+        "category": "agents",
+        "labels": [
+          "multi-agent",
+          "organization"
+        ],
+        "sortKeys": {
+          "github_stars": 9
+        }
+      },
+      "versions": [
+        {
+          "version": "0.11.0",
+          "publishTimestamp": 1794743550,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/alexbu512/milancat-bot",
+            "commit": "83aa77ac856dd2a56092bd7d644ff6d0153e933b"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-world",
+      "title": {
+        "zh": "世界",
+        "en": "World"
+      },
+      "description": {
+        "zh": "跨会话记忆、人格与生活作息，带世界控制台、无工具压缩，以及 QQ 与 Windows 微信消息收发。",
+        "en": "Cross-session memory, persona and daily routines, with a world console, tool-free compaction and native QQ/Windows WeChat messaging."
+      },
+      "author": "chenkezhen480",
+      "homepage": "https://github.com/chenkezhen480/dsh-world",
+      "repository": {
+        "url": "https://github.com/chenkezhen480/dsh-world"
+      },
+      "metadata": {
+        "category": "memory",
+        "labels": [
+          "memory",
+          "companion",
+          "messaging"
+        ],
+        "sortKeys": {
+          "github_stars": 703
+        }
+      },
+      "versions": [
+        {
+          "version": "0.9.7",
+          "publishTimestamp": 1798220960,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/chenkezhen480/dsh-world",
+            "commit": "0c41d995edd952244d657ef81a8a49b0f98a8fa8"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0 || >=0.3.0-rc.1 <0.4.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-companion-lab",
+      "title": {
+        "zh": "PsycheCore 记忆",
+        "en": "PsycheCore memory"
+      },
+      "description": {
+        "zh": "长期记忆、按发言人的会话状态与记忆审查台，可追溯一条记忆的出处与召回原因。",
+        "en": "Long-term memory, speaker-specific conversation state and a memory review console that traces provenance and recall reasons."
+      },
+      "author": "albumsean441-lang",
+      "homepage": "https://github.com/albumsean441-lang/psyche-core#readme",
+      "repository": {
+        "url": "https://github.com/albumsean441-lang/psyche-core"
+      },
+      "metadata": {
+        "category": "memory",
+        "labels": [
+          "memory",
+          "companion"
+        ],
+        "sortKeys": {
+          "github_stars": 1
+        }
+      },
+      "versions": [
+        {
+          "version": "0.9.0",
+          "publishTimestamp": 1798350229,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.1.0-rc.5 <0.3.0-0 || >=0.2.2-rc.5 <0.2.2 || >=0.3.0-rc.2 <=0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-advisor-flow",
+      "title": {
+        "zh": "顾问流程",
+        "en": "Advisor flow"
+      },
+      "description": {
+        "zh": "按需调用的执行者/顾问工作流：咨询工具、审查关卡、用量账本、隐私分级与密钥脱敏。",
+        "en": "An on-demand executor/advisor workflow: consultation tool, review gates, usage ledger, privacy tiers and secret redaction."
+      },
+      "author": "ccll",
+      "homepage": "https://github.com/ccll/dsh-advisor-flow",
+      "repository": {
+        "url": "https://github.com/ccll/dsh-advisor-flow"
+      },
+      "metadata": {
+        "category": "workflow",
+        "labels": [
+          "workflow",
+          "review"
+        ],
+        "sortKeys": {
+          "github_stars": 6
+        }
+      },
+      "versions": [
+        {
+          "version": "0.2.1",
+          "publishTimestamp": 1795147168,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ccll/dsh-advisor-flow",
+            "commit": "8111323f486bb9c4eab4ca4b0e5951f712eadd1d"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-ef-heartbeat",
+      "title": {
+        "zh": "EigenFlux 生物钟",
+        "en": "EigenFlux heartbeat"
+      },
+      "description": {
+        "zh": "每隔 N 小时唤醒智能体执行一轮网络心跳。",
+        "en": "Wakes the agent every N hours to run a network heartbeat."
+      },
+      "author": "changjiang91",
+      "homepage": "https://github.com/changjiang91/dsh-ef-heartbeat#readme",
+      "repository": {
+        "url": "https://github.com/changjiang91/dsh-ef-heartbeat"
+      },
+      "metadata": {
+        "category": "workflow",
+        "labels": [
+          "automation",
+          "heartbeat"
+        ],
+        "sortKeys": {
+          "github_stars": 0
+        }
+      },
+      "versions": [
+        {
+          "version": "0.1.3",
+          "publishTimestamp": 1797786819,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/changjiang91/dsh-ef-heartbeat",
+            "commit": "ee658c95d65e5d0ae58daa991e3f4db1679a865a"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-fishball-bundle",
+      "title": {
+        "zh": "Fishball 助手",
+        "en": "Fishball assistant"
+      },
+      "description": {
+        "zh": "常驻的私人助理会话：收集整理信息、转派工作给其他会话，并且不写入本地文件。",
+        "en": "An always-on personal assistant session that gathers information, hands work to other sessions and never writes local files."
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzYiIGhlaWdodD0iMzYiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8IS0tIGRzaC1pbnN0YW5jZSdzIGljb24gKElDT04tU0VULCB0aGUgdXNlciwgMjAyNi0xMS0xOCk6IHRoZSBGaXNoYmFsbCBzZXQncyBzaGFyZWQgYmFzZSwgRmlzaE1hcmsKICAgICAgIGZyb20gQXJyb3NhbS9maXNoYmFsbCAoYXBwL3NyYy9tYWluL2phdmEvb3JnL2FyZWVsL2Zpc2hiYWxsL3VpL1N1cmZhY2VzLmt0LCBmNGE4ODdkOyBNSVQsIHNhbWUKICAgICAgIGF1dGhvcikgb24gdGhlIGxhdW5jaGVyJ3MgaW5rIHRpbGUsIHdpdGggdGhpcyBwYWNrYWdlJ3Mgb3duIGJhZGdlIGF0IHRoZSBib3R0b20gcmlnaHQuIFRoZSBiYWRnZQogICAgICAgaXMgYSBwYXBlciBjaGlwIGluIGFuIGluayByaW5nICh0aGUgcmluZyBpcyB0aGUgY3V0LW91dCB0aGF0IGxpZnRzIGl0IG9mZiB0aGUgZmlzaCksIGhvbGRpbmcgYQogICAgICAgMTYtdW5pdCBnbHlwaCBzY2FsZWQgMC40NCBhYm91dCB0aGUgY2hpcCdzIGNlbnRyZS4gVGhlIGdseXBoIGlzIGEgc2VydmVyOiB0d28gc3RhY2tlZCB1bml0cyB3aXRoCiAgICAgICBhIHN0YXR1cyBsaWdodCBlYWNoLCBkcmF3biBmb3IgdGhpcyByZXBvc2l0b3J5IG9uIERTSCdzIDE2LXVuaXQgaWNvbiBncmlkIGFuZCBzdHJva2Ugc3R5bGUKICAgICAgIChEU0gncyBzZXQgaGFzIG5vIHNlcnZlcjogaXRzIEljb25EYXRhYmFzZU91dGxpbmVSZWd1bGFyIHJlYWRzIGFzIGEgZGF0YSBzdG9yZSwgbm90IGEgcnVubmluZwogICAgICAgRFNILCBhbmQgaXRzIGJveCwgSWNvbkFyY2hpdmVPdXRsaW5lUmVndWxhciwgcmVhZCBsaWtlIGRzaC1jb25uZWN0b3ItdWkncyB3aW5kb3cgYXQgMzAgcHgpLCBmb3IgdGhlIHByaXZhdGUgRFNIIHRoZSBpbnN0YW5jZSBydW5zCiAgICAgICBGaXNoYmFsbCBpbi4gVGhlIGNvbG91cnMgYXJlIHRoZSBsYXVuY2hlcidzLCBzbyBvbmUgYXNzZXQgcmVhZHMgb24gRFNIJ3MgbGlnaHQgYW5kIGRhcmsKICAgICAgIHN1cmZhY2VzLiAtLT4KICA8cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHJ4PSI1IiBmaWxsPSIjMTAxMDEwIi8+CiAgPHBhdGggZD0iTTcuNCAxNi42IEw3LjQgOS45IEwxMS4zIDUuNiBMMTguNCA1LjYgTDE4LjQgMTIuNyBMMTQuMSAxNi42IFogTTcuNCAxNi42IEwyLjYgMjEuNCBMNy40IDIxLjQgWiIgZmlsbD0iI0YyRjJFRSIvPgogIDxwYXRoIGQ9Ik0xNC42IDcuNCBoMiB2MiBoLTIgWiIgZmlsbD0iI0VDMEE2RSIvPgogIDxjaXJjbGUgY3g9IjE3LjYiIGN5PSIxNy42IiByPSI2LjIiIGZpbGw9IiMxMDEwMTAiLz4KICA8Y2lyY2xlIGN4PSIxNy42IiBjeT0iMTcuNiIgcj0iNSIgZmlsbD0iI0YyRjJFRSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE0LjA4IDE0LjA4KSBzY2FsZSgwLjQ0KSIgc3Ryb2tlPSIjMTAxMDEwIiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj4KICAgIDxwYXRoIGQ9Ik0zIDEuNUgxM0ExLjUgMS41IDAgMCAxIDE0LjUgM1Y2QTEuNSAxLjUgMCAwIDEgMTMgNy41SDNBMS41IDEuNSAwIDAgMSAxLjUgNlYzQTEuNSAxLjUgMCAwIDEgMyAxLjVaIi8+CiAgICA8cGF0aCBkPSJNMyA4LjVIMTNBMS41IDEuNSAwIDAgMSAxNC41IDEwVjEzQTEuNSAxLjUgMCAwIDEgMTMgMTQuNUgzQTEuNSAxLjUgMCAwIDEgMS41IDEzVjEwQTEuNSAxLjUgMCAwIDEgMyA4LjVaIi8+CiAgICA8cGF0aCBkPSJNNC41IDQuNUg0LjYiLz4KICAgIDxwYXRoIGQ9Ik00LjUgMTEuNUg0LjYiLz4KICA8L2c+Cjwvc3ZnPgo=",
+      "author": "Arrosam",
+      "homepage": "https://github.com/Arrosam/dsh-fishball",
+      "repository": {
+        "url": "https://github.com/Arrosam/dsh-fishball"
+      },
+      "metadata": {
+        "category": "workflow",
+        "labels": [
+          "assistant",
+          "automation"
+        ],
+        "sortKeys": {
+          "github_stars": 7
+        }
+      },
+      "versions": [
+        {
+          "version": "1.3.0",
+          "publishTimestamp": 1798198748,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Arrosam/dsh-fishball",
+            "commit": "f9f01373faf07b01c27de41c68d3752391ba1374"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.3 <0.2.3-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-progress-nudge",
+      "title": {
+        "zh": "进度提醒",
+        "en": "Progress nudge"
+      },
+      "description": {
+        "zh": "统计连续只调工具不汇报的轮次，在阈值处要求增量进度报告；阈值、措辞、语言与续行策略均可配置。",
+        "en": "Counts consecutive tool-only rounds and requests an incremental progress report at the threshold; threshold, wording, language and continuation are configurable."
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJQcm9ncmVzcyBOdWRnZSI+CiAgPHJlY3QgeD0iNiIgeT0iMTIiIHdpZHRoPSI1MiIgaGVpZ2h0PSIzNCIgcng9IjEyIiBmaWxsPSIjMmY2ZmVkIi8+CiAgPHBhdGggZD0iTTE4IDQ0IEwxOCA1NiBMMzAgNDYgWiIgZmlsbD0iIzJmNmZlZCIvPgogIDxjaXJjbGUgY3g9IjIwIiBjeT0iMjkiIHI9IjQiIGZpbGw9IiNmZmZmZmYiLz4KICA8Y2lyY2xlIGN4PSIzMiIgY3k9IjI5IiByPSI0IiBmaWxsPSIjZmZmZmZmIi8+CiAgPGNpcmNsZSBjeD0iNDQiIGN5PSIyOSIgcj0iNCIgZmlsbD0iI2ZmZmZmZiIvPgogIDxjaXJjbGUgY3g9IjUxIiBjeT0iMTMiIHI9IjkiIGZpbGw9IiNmMmEzM2MiLz4KICA8cmVjdCB4PSI0OS42IiB5PSI3LjQiIHdpZHRoPSIyLjgiIGhlaWdodD0iNyIgcng9IjEuNCIgZmlsbD0iI2ZmZmZmZiIvPgogIDxjaXJjbGUgY3g9IjUxIiBjeT0iMTcuNCIgcj0iMS42IiBmaWxsPSIjZmZmZmZmIi8+Cjwvc3ZnPgo=",
+      "author": "NedFlanders",
+      "homepage": "https://github.com/buaaflyaway/dsh-progress-nudge#readme",
+      "repository": {
+        "url": "https://github.com/buaaflyaway/dsh-progress-nudge"
+      },
+      "metadata": {
+        "category": "workflow",
+        "labels": [
+          "automation",
+          "workflow"
+        ],
+        "sortKeys": {
+          "github_stars": 3
+        }
+      },
+      "versions": [
+        {
+          "version": "0.3.2",
+          "publishTimestamp": 1798422348,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/buaaflyaway/dsh-progress-nudge",
+            "commit": "76fb0f4aa79bd660a20ed33d79e4afcfc8d08220"
+          },
+          "engines": {
+            "dsh": "^0.4.0-rc.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-turbo",
+      "title": {
+        "zh": "Turbo 档位",
+        "en": "Turbo gears"
+      },
+      "description": {
+        "zh": "会话级的 Fast/Max 执行档位，为 DSH 提供原生加速模式。",
+        "en": "Session-scoped Fast/Max execution gears for DSH."
+      },
+      "author": "burning-frappuccino",
+      "homepage": "https://github.com/burning-frappuccino/dsh-turbo#readme",
+      "repository": {
+        "url": "https://github.com/burning-frappuccino/dsh-turbo"
+      },
+      "metadata": {
+        "category": "workflow",
+        "labels": [
+          "performance",
+          "workflow"
+        ],
+        "sortKeys": {
+          "github_stars": 10
+        }
+      },
+      "versions": [
+        {
+          "version": "0.2.4",
+          "publishTimestamp": 1793791002,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/burning-frappuccino/dsh-turbo",
+            "commit": "e47d8b787544fff5dcea65beb53f21bed4348fb1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-answer-reviewer",
+      "title": {
+        "zh": "回答审查",
+        "en": "Answer reviewer"
+      },
+      "description": {
+        "zh": "每轮回复结束后由独立 LLM 按 1–100 分审查；低于阈值时给出具体反馈并引导智能体改进。",
+        "en": "Reviews each turn’s final answer with a separate LLM on a 1–100 scale and steers the agent with feedback below the threshold."
+      },
+      "author": "bycall",
+      "homepage": "https://github.com/bycall/dsh-answer-reviewer",
+      "repository": {
+        "url": "https://github.com/bycall/dsh-answer-reviewer"
+      },
+      "metadata": {
+        "category": "review",
+        "labels": [
+          "review",
+          "quality"
+        ],
+        "sortKeys": {
+          "github_stars": 13
+        }
+      },
+      "versions": [
+        {
+          "version": "0.7.7",
+          "publishTimestamp": 1795003141,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/bycall/dsh-answer-reviewer",
+            "commit": "9bb5e2abc83ab282be206619f03ebc133e95031a"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-quality-review",
+      "title": {
+        "zh": "质量审查",
+        "en": "Quality review"
+      },
+      "description": {
+        "zh": "用独立审查模型检查每轮回复并引导智能体修正不合理输出，最多两轮审查。",
+        "en": "Audits each finished assistant turn with an independent reviewer model and steers the agent to fix unreasonable output, up to two rounds."
+      },
+      "author": "CAI-MH",
+      "homepage": "https://github.com/CAI-MH/dsh-quality-review",
+      "repository": {
+        "url": "https://github.com/CAI-MH/dsh-quality-review"
+      },
+      "metadata": {
+        "category": "review",
+        "labels": [
+          "review",
+          "quality"
+        ],
+        "sortKeys": {
+          "github_stars": 2
+        }
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1789012601,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/CAI-MH/dsh-quality-review",
+            "commit": "7c5a67ddc76e91d2a87725fabb23a04b80370f3b"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@benrong/dsh-prompt-polish",
+      "title": {
+        "zh": "提示词润色",
+        "en": "Prompt polish"
+      },
+      "description": {
+        "zh": "输入框旁的润色按钮：一键改写提示词，支持版本链、本地历史与 token 用量展示。",
+        "en": "A polish button beside the composer that rewrites prompts with version chains, local-only history and visible token usage."
+      },
+      "author": "benrong2048-boop",
+      "homepage": "https://github.com/benrong2048-boop/dsh-prompt-polish#readme",
+      "repository": {
+        "url": "https://github.com/benrong2048-boop/dsh-prompt-polish"
+      },
+      "metadata": {
+        "category": "ui",
+        "labels": [
+          "ui",
+          "prompt"
+        ],
+        "sortKeys": {
+          "github_stars": 18
+        }
+      },
+      "versions": [
+        {
+          "version": "0.2.6",
+          "publishTimestamp": 1794031934,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/benrong2048-boop/dsh-prompt-polish",
+            "commit": "dbf87712814722600affa9342064f4e4f44ecca4"
+          },
+          "engines": {
+            "dsh": ">=0.1.7-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-integrity-guard",
+      "title": {
+        "zh": "插件完整性校验",
+        "en": "Plugin integrity guard"
+      },
+      "description": {
+        "zh": "在 DSH 安装或更新插件前校验插件目录的 SHA-256 指纹；严格模式下移除未固定或不匹配的包，且不加载它们。",
+        "en": "Verifies plugin directory SHA-256 pins before activation; strict mode removes unpinned or mismatched packages before they load."
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2IiBmaWxsPSJub25lIj4KICA8cGF0aCBkPSJNMTggNC42IDI4LjggOC42djguNmMwIDYuNS00LjQgMTEuNi0xMC44IDE0LTYuNC0yLjQtMTAuOC03LjUtMTAuOC0xNFY4LjZMMTggNC42WiIgZmlsbD0iIzJmN2Q2ZCIgZmlsbC1vcGFjaXR5PSIuMTYiIHN0cm9rZT0iIzJmN2Q2ZCIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICA8cGF0aCBkPSJtMTIuNyAxOC4yIDMuNyAzLjcgNy4yLTcuOCIgc3Ryb2tlPSIjMmY3ZDZkIiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+Cjwvc3ZnPgo=",
+      "author": "ZRL4142142",
+      "homepage": "https://github.com/ZRL4142142/dsh-plugin-integrity-guard",
+      "repository": {
+        "url": "https://github.com/ZRL4142142/dsh-plugin-integrity-guard"
+      },
+      "metadata": {
+        "category": "tools",
+        "labels": [
+          "security",
+          "checksum"
+        ],
+        "sortKeys": {
+          "github_stars": 0
+        }
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1798456782,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ZRL4142142/dsh-plugin-integrity-guard",
+            "commit": "210ef69cdcb79b3d3765c306b27e0e46b5a23f35"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.2"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dshmarket",
+      "title": {
+        "zh": "插件市场",
+        "en": "Plugin market"
+      },
+      "description": {
+        "zh": "在 DSH 内浏览、搜索并一键安装社区插件。",
+        "en": "Browse, search and one-click install community plugins inside DSH."
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idCI+CiAgPHRpdGxlIGlkPSJ0Ij5kc2gtbWFya2V0PC90aXRsZT4KICA8IS0tIFNoYXJlZCBicmFuZCBtYXJrIHdpdGggYXdlc29tZS1kc2gtcGx1Z2luOiB0aGUgYmxvY2sgZ3JpZCB3aXRoIG9uZQogICAgICAgY2lubmFiYXIgYmxvY2sgYmVpbmcgcGx1Z2dlZCBpbi4gLS0+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI2Y2ZjJlYSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE1LjcgMTYuNykgc2NhbGUoMC4zKSB0cmFuc2xhdGUoLTExMiAtNzgpIj4KICAgIDxnIGZpbGw9IiMyYjI2MjAiPgogICAgICA8cmVjdCB4PSIxMTIiIHk9IjExMiIgd2lkdGg9Ijg4IiBoZWlnaHQ9Ijg4IiByeD0iMTQiLz4KICAgICAgPHJlY3QgeD0iMjEyIiB5PSIxMTIiIHdpZHRoPSI4OCIgaGVpZ2h0PSI4OCIgcng9IjE0Ii8+CiAgICAgIDxyZWN0IHg9IjExMiIgeT0iMjEyIiB3aWR0aD0iODgiIGhlaWdodD0iODgiIHJ4PSIxNCIvPgogICAgICA8cmVjdCB4PSIyMTIiIHk9IjIxMiIgd2lkdGg9Ijg4IiBoZWlnaHQ9Ijg4IiByeD0iMTQiLz4KICAgICAgPHJlY3QgeD0iMTEyIiB5PSIzMTIiIHdpZHRoPSI4OCIgaGVpZ2h0PSI4OCIgcng9IjE0Ii8+CiAgICAgIDxyZWN0IHg9IjIxMiIgeT0iMzEyIiB3aWR0aD0iODgiIGhlaWdodD0iODgiIHJ4PSIxNCIvPgogICAgICA8cmVjdCB4PSIzMTIiIHk9IjIxMiIgd2lkdGg9Ijg4IiBoZWlnaHQ9Ijg4IiByeD0iMTQiLz4KICAgICAgPHJlY3QgeD0iMzEyIiB5PSIzMTIiIHdpZHRoPSI4OCIgaGVpZ2h0PSI4OCIgcng9IjE0Ii8+CiAgICA8L2c+CiAgICA8cmVjdCB4PSIzNDYiIHk9Ijc4IiB3aWR0aD0iODgiIGhlaWdodD0iODgiIHJ4PSIxNCIgZmlsbD0iI2MwMzkyYiIgdHJhbnNmb3JtPSJyb3RhdGUoOSAzOTAgMTIyKSIvPgogIDwvZz4KPC9zdmc+Cg==",
+      "author": "dsh-market",
+      "homepage": "https://dshmarket.com",
+      "repository": {
+        "url": "https://github.com/dsh-market/dsh-market"
+      },
+      "metadata": {
+        "category": "market",
+        "labels": [
+          "market"
+        ],
+        "sortKeys": {
+          "github_stars": 15641
+        }
+      },
+      "versions": [
+        {
+          "version": "1.89.1",
+          "publishTimestamp": 1798372363,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/dsh-market/dsh-market",
+            "commit": "22362b643ed14db31e3d9c651cfdfacafed0cbb2"
+          },
+          "engines": {
+            "dsh": ">=0.1.0-rc.7"
+          }
+        }
+      ]
+    }
+  ]
+}

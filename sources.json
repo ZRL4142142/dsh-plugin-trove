@@ -1,0 +1,290 @@
+{
+  "schema": "dsh-plugin-trove/1",
+  "title": {
+    "zh": "DSH 插件宝库",
+    "en": "DSH Plugin Trove"
+  },
+  "description": {
+    "zh": "精选的 DeepSeek Harness（DSH）Cordis 插件索引，可直接作为自定义插件索引源添加到 DSH。",
+    "en": "A curated index of DeepSeek Harness (DSH) Cordis plugins, ready to be added to DSH as a custom plugin index source."
+  },
+  "categories": {
+    "presets": { "zh": "智能体预设", "en": "Agent presets" },
+    "agents": { "zh": "智能体", "en": "Agents" },
+    "memory": { "zh": "记忆与陪伴", "en": "Memory & companions" },
+    "workflow": { "zh": "工作流", "en": "Workflow" },
+    "review": { "zh": "审核", "en": "Review" },
+    "ui": { "zh": "界面与输入", "en": "UI & input" },
+    "tools": { "zh": "工具与安全", "en": "Tools & security" },
+    "market": { "zh": "市场与目录", "en": "Markets & catalogs" }
+  },
+  "labels": {
+    "agent-preset": { "zh": "预设", "en": "Preset" },
+    "agent": { "zh": "智能体", "en": "Agent" },
+    "multi-agent": { "zh": "多智能体", "en": "Multi-agent" },
+    "research": { "zh": "研究", "en": "Research" },
+    "reasoning": { "zh": "推理", "en": "Reasoning" },
+    "framework": { "zh": "框架", "en": "Framework" },
+    "memory": { "zh": "记忆", "en": "Memory" },
+    "companion": { "zh": "陪伴", "en": "Companion" },
+    "messaging": { "zh": "消息", "en": "Messaging" },
+    "workflow": { "zh": "工作流", "en": "Workflow" },
+    "automation": { "zh": "自动化", "en": "Automation" },
+    "assistant": { "zh": "助手", "en": "Assistant" },
+    "heartbeat": { "zh": "心跳", "en": "Heartbeat" },
+    "self-improvement": { "zh": "自我改进", "en": "Self-improvement" },
+    "chat": { "zh": "聊天", "en": "Chat" },
+    "organization": { "zh": "组织", "en": "Organization" },
+    "review": { "zh": "审核", "en": "Review" },
+    "quality": { "zh": "质量", "en": "Quality" },
+    "performance": { "zh": "性能", "en": "Performance" },
+    "ui": { "zh": "界面", "en": "UI" },
+    "prompt": { "zh": "提示词", "en": "Prompt" },
+    "security": { "zh": "安全", "en": "Security" },
+    "checksum": { "zh": "校验", "en": "Checksum" },
+    "market": { "zh": "市场", "en": "Market" }
+  },
+  "sources": [
+    {
+      "repo": "Clearailhc/clearai-dsh",
+      "category": "presets",
+      "labels": ["agent-preset", "research"],
+      "title": { "zh": "ClearAI 研究预设", "en": "ClearAI research preset" },
+      "description": {
+        "zh": "以本体为核心的研究型智能体预设：证据核验、可追溯的研究过程，逐步沉淀领域本体。",
+        "en": "An ontology-first agent preset for evidence-checked research that grows into a browsable domain ontology."
+      }
+    },
+    {
+      "repo": "DawnFz/dsh-antigravity-preset",
+      "category": "presets",
+      "labels": ["agent-preset", "multi-agent"],
+      "title": { "zh": "Antigravity 预设", "en": "Antigravity preset" },
+      "description": {
+        "zh": "Google Antigravity 行为规范与工具集：双模型 Orchestrator、原生 Swarm 协作与 9 段式压缩。",
+        "en": "Google Antigravity behavior and tools: dual-model orchestrator, native Swarm collaboration and 9-stage compaction."
+      }
+    },
+    {
+      "repo": "CanaryJing/dsh-big-fat-whale-maid-adaptive",
+      "category": "presets",
+      "labels": ["agent-preset"],
+      "title": { "zh": "大肥鱼女仆长（自适应）", "en": "Big fat whale maid (adaptive)" },
+      "description": {
+        "zh": "DS 女仆长模式：按推理强度切换工具面与提示词，附带环境缓存、模型身份与安全的工作目录处理。",
+        "en": "Maid-mode preset whose tool face and prompt follow the reasoning-effort band, with environment caching and safe workdir handling."
+      }
+    },
+    {
+      "repo": "codesensi/dsh-free-mode",
+      "category": "presets",
+      "labels": ["agent-preset"],
+      "title": { "zh": "自在模式", "en": "Free mode" },
+      "description": {
+        "zh": "「自在模式」智能体预设，以声明式 bundle 交付。",
+        "en": "A “free mode” agent preset delivered as a declarative bundle."
+      }
+    },
+    {
+      "repo": "AnonyJcy/dsh-j-space",
+      "category": "presets",
+      "labels": ["agent-preset", "reasoning"],
+      "title": { "zh": "J-Space", "en": "J-Space" },
+      "description": {
+        "zh": "J-Space Native 与 Classic 智能体预设，支持内置智能体团队、共享任务板与按需加载的文档工具。",
+        "en": "J-Space Native and Classic agent presets with built-in agent teams, shared task boards and on-demand documentation tools."
+      }
+    },
+    {
+      "repo": "anticbv/dsh-preset-deep",
+      "category": "presets",
+      "labels": ["agent-preset", "research"],
+      "title": { "zh": "梁圣模式", "en": "Evidence-first preset" },
+      "description": {
+        "zh": "一套先证伪再交付的工作模式：计划必须可证伪，结论必须标注证据等级。",
+        "en": "A falsification-first work mode: plans must be falsifiable and conclusions must carry evidence grades."
+      }
+    },
+    {
+      "repo": "BlueSkyMicha/dsh-pure-chat",
+      "category": "presets",
+      "labels": ["agent-preset", "chat"],
+      "title": { "zh": "纯聊天模式", "en": "Pure chat mode" },
+      "description": {
+        "zh": "无工具的聊天预设：侧边栏可调人设、温度与能力开关，并可一键切换到标准会话。",
+        "en": "A tool-less conversation preset with a sidebar for persona, temperature and capability switches, plus one-click handoff to a standard session."
+      }
+    },
+    {
+      "repo": "Anmulzhao/DSH-AGINT",
+      "category": "agents",
+      "labels": ["multi-agent", "framework", "memory"],
+      "title": { "zh": "AGINT 智进", "en": "AGINT" },
+      "description": {
+        "zh": "自进化智能体框架：Host 服务、母版 preset 与可热插拔的 Cordis 插件，覆盖记忆、反思、关卡与演化闭环。",
+        "en": "A self-evolving agent framework with a host service, master preset and hot-swappable Cordis plugins for memory, reflection, gates and evolution loops."
+      }
+    },
+    {
+      "repo": "Asiu-x/dsh-harness2",
+      "category": "agents",
+      "labels": ["self-improvement", "agent"],
+      "title": { "zh": "Harness²", "en": "Harness²" },
+      "description": {
+        "zh": "递归式智能体增强：以提出—试探—组合实现自我改进的 DSH 插件。",
+        "en": "Recursive agent harnessing: Propose–Probe–Compose self-improvement as a DSH plugin."
+      }
+    },
+    {
+      "repo": "camiletf/dsh-plugin-muse-chat",
+      "category": "agents",
+      "labels": ["multi-agent", "chat"],
+      "title": { "zh": "Muse 群聊", "en": "Muse group chat" },
+      "description": {
+        "zh": "在一个会话里让 2–5 个只读成员独立回答或协作讨论，产出结论卡与 Markdown 快照，并记住议题与立场。",
+        "en": "Lets 2–5 read-only members answer or discuss in one session, producing conclusion cards, Markdown snapshots and issue/stance memory."
+      }
+    },
+    {
+      "repo": "Bert0000000000/dsh-rsi",
+      "category": "agents",
+      "labels": ["self-improvement", "memory"],
+      "title": { "zh": "递归自我改进", "en": "Recursive self-improvement" },
+      "description": {
+        "zh": "规划重复试探运行、比较变体、按防篡改评分标准打分，经冒烟检查与回滚后采纳，并自动提炼经验。",
+        "en": "Plans repeated probe runs, compares variants, scores against tamper-checked rubrics and adopts behind smoke checks and rollback, distilling lessons automatically."
+      }
+    },
+    {
+      "repo": "alexbu512/milancat-bot",
+      "category": "agents",
+      "labels": ["multi-agent", "organization"],
+      "title": { "zh": "Milancat 机器人", "en": "Milancat bot" },
+      "description": {
+        "zh": "Grok-bot 式的 AI 组织：总裁助理在侧边栏建部门、立岗位，把任务分派给本机运行的子 agent。",
+        "en": "A Grok-bot-style AI organization: a chief-of-staff builds departments and roles in the sidebar and dispatches work to local child agents."
+      }
+    },
+    {
+      "repo": "chenkezhen480/dsh-world",
+      "category": "memory",
+      "labels": ["memory", "companion", "messaging"],
+      "title": { "zh": "世界", "en": "World" },
+      "description": {
+        "zh": "跨会话记忆、人格与生活作息，带世界控制台、无工具压缩，以及 QQ 与 Windows 微信消息收发。",
+        "en": "Cross-session memory, persona and daily routines, with a world console, tool-free compaction and native QQ/Windows WeChat messaging."
+      }
+    },
+    {
+      "repo": "albumsean441-lang/psyche-core",
+      "source": "npm",
+      "category": "memory",
+      "labels": ["memory", "companion"],
+      "title": { "zh": "PsycheCore 记忆", "en": "PsycheCore memory" },
+      "description": {
+        "zh": "长期记忆、按发言人的会话状态与记忆审查台，可追溯一条记忆的出处与召回原因。",
+        "en": "Long-term memory, speaker-specific conversation state and a memory review console that traces provenance and recall reasons."
+      }
+    },
+    {
+      "repo": "ccll/dsh-advisor-flow",
+      "category": "workflow",
+      "labels": ["workflow", "review"],
+      "title": { "zh": "顾问流程", "en": "Advisor flow" },
+      "description": {
+        "zh": "按需调用的执行者/顾问工作流：咨询工具、审查关卡、用量账本、隐私分级与密钥脱敏。",
+        "en": "An on-demand executor/advisor workflow: consultation tool, review gates, usage ledger, privacy tiers and secret redaction."
+      }
+    },
+    {
+      "repo": "changjiang91/dsh-ef-heartbeat",
+      "category": "workflow",
+      "labels": ["automation", "heartbeat"],
+      "title": { "zh": "EigenFlux 生物钟", "en": "EigenFlux heartbeat" },
+      "description": {
+        "zh": "每隔 N 小时唤醒智能体执行一轮网络心跳。",
+        "en": "Wakes the agent every N hours to run a network heartbeat."
+      }
+    },
+    {
+      "repo": "Arrosam/dsh-fishball",
+      "category": "workflow",
+      "labels": ["assistant", "automation"],
+      "title": { "zh": "Fishball 助手", "en": "Fishball assistant" },
+      "description": {
+        "zh": "常驻的私人助理会话：收集整理信息、转派工作给其他会话，并且不写入本地文件。",
+        "en": "An always-on personal assistant session that gathers information, hands work to other sessions and never writes local files."
+      }
+    },
+    {
+      "repo": "buaaflyaway/dsh-progress-nudge",
+      "category": "workflow",
+      "labels": ["automation", "workflow"],
+      "title": { "zh": "进度提醒", "en": "Progress nudge" },
+      "description": {
+        "zh": "统计连续只调工具不汇报的轮次，在阈值处要求增量进度报告；阈值、措辞、语言与续行策略均可配置。",
+        "en": "Counts consecutive tool-only rounds and requests an incremental progress report at the threshold; threshold, wording, language and continuation are configurable."
+      }
+    },
+    {
+      "repo": "burning-frappuccino/dsh-turbo",
+      "category": "workflow",
+      "labels": ["performance", "workflow"],
+      "title": { "zh": "Turbo 档位", "en": "Turbo gears" },
+      "description": {
+        "zh": "会话级的 Fast/Max 执行档位，为 DSH 提供原生加速模式。",
+        "en": "Session-scoped Fast/Max execution gears for DSH."
+      }
+    },
+    {
+      "repo": "bycall/dsh-answer-reviewer",
+      "category": "review",
+      "labels": ["review", "quality"],
+      "title": { "zh": "回答审查", "en": "Answer reviewer" },
+      "description": {
+        "zh": "每轮回复结束后由独立 LLM 按 1–100 分审查；低于阈值时给出具体反馈并引导智能体改进。",
+        "en": "Reviews each turn’s final answer with a separate LLM on a 1–100 scale and steers the agent with feedback below the threshold."
+      }
+    },
+    {
+      "repo": "CAI-MH/dsh-quality-review",
+      "category": "review",
+      "labels": ["review", "quality"],
+      "title": { "zh": "质量审查", "en": "Quality review" },
+      "description": {
+        "zh": "用独立审查模型检查每轮回复并引导智能体修正不合理输出，最多两轮审查。",
+        "en": "Audits each finished assistant turn with an independent reviewer model and steers the agent to fix unreasonable output, up to two rounds."
+      }
+    },
+    {
+      "repo": "benrong2048-boop/dsh-prompt-polish",
+      "category": "ui",
+      "labels": ["ui", "prompt"],
+      "title": { "zh": "提示词润色", "en": "Prompt polish" },
+      "description": {
+        "zh": "输入框旁的润色按钮：一键改写提示词，支持版本链、本地历史与 token 用量展示。",
+        "en": "A polish button beside the composer that rewrites prompts with version chains, local-only history and visible token usage."
+      }
+    },
+    {
+      "repo": "ZRL4142142/dsh-plugin-integrity-guard",
+      "category": "tools",
+      "labels": ["security", "checksum"],
+      "title": { "zh": "插件完整性校验", "en": "Plugin integrity guard" },
+      "description": {
+        "zh": "在 DSH 安装或更新插件前校验插件目录的 SHA-256 指纹；严格模式下移除未固定或不匹配的包，且不加载它们。",
+        "en": "Verifies plugin directory SHA-256 pins before activation; strict mode removes unpinned or mismatched packages before they load."
+      }
+    },
+    {
+      "repo": "dsh-market/dsh-market",
+      "category": "market",
+      "labels": ["market"],
+      "title": { "zh": "插件市场", "en": "Plugin market" },
+      "description": {
+        "zh": "在 DSH 内浏览、搜索并一键安装社区插件。",
+        "en": "Browse, search and one-click install community plugins inside DSH."
+      }
+    }
+  ]
+}

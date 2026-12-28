@@ -1,0 +1,35 @@
+{
+  "name": "dsh-plugin-trove",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A curated index of DeepSeek Harness (DSH) Cordis plugins, published as a DSH plugin market index (format 1).",
+  "license": "CC0-1.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ZRL4142142/dsh-plugin-trove.git"
+  },
+  "homepage": "https://github.com/ZRL4142142/dsh-plugin-trove#readme",
+  "bugs": {
+    "url": "https://github.com/ZRL4142142/dsh-plugin-trove/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "cordis",
+    "plugin-index",
+    "trove"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build-index.mjs",
+    "validate": "node scripts/validate.mjs",
+    "test": "node scripts/validate.mjs"
+  },
+  "devDependencies": {
+    "@deepseek-ai/dsh-plugin-market-index": "0.3.0-rc.2"
+  }
+}
