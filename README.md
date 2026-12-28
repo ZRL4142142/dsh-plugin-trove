@@ -3,20 +3,25 @@
 [![License: CC0-1.0](https://img.shields.io/badge/license-CC0%201.0-lightgrey.svg)](LICENSE)
 [![DSH market index](https://img.shields.io/badge/DSH%20market%20index-v1-4d6bfe.svg)](https://github.com/ZRL4142142/dsh-plugin-trove/blob/main/index.json)
 
-精选的 DeepSeek Harness（DSH）Cordis 插件宝库。本仓库本身就是一个标准的 **DSH 自定义插件索引（format 1）**：把仓库地址添加为索引源，就能在 DSH 的「发现」页里浏览、查看版本并安装。
+**精选的 DeepSeek Harness（DSH）Cordis 插件索引，打开「发现」就能逛。**
+
+把仓库地址添加为索引源，即可在 DSH 里浏览、查看版本并安装：
+
+```text
+https://github.com/ZRL4142142/dsh-plugin-trove
+```
+
+![DSH 插件宝库](assets/promo-card.png)
+
+## 三步使用
+
+1. **启用索引**：插件 → 实验性插件 → 开启「自定义插件索引」。
+2. **添加索引源**：发现 → 添加索引源，粘贴上面的仓库地址。
+3. **搜索安装**：按分类或关键词找到插件，选择版本并确认。
+
+目录当前收录 **24** 个插件，按智能体预设、智能体、记忆与陪伴、工作流、审核、界面与输入、工具与安全、市场与目录分为 8 类。每个版本都固定到具体 Git 提交或精确 npm 版本，不跟随分支漂移。
 
 索引只收录元数据（标题、说明、分类、仓库和固定提交），不托管插件代码，也不执行任何插件代码。收录不代表安全审计或官方背书，安装前请在确认框中核对来源。
-
-## 添加为索引源
-
-1. 打开 **插件** → **实验性插件**，开启 **自定义插件索引**。
-2. 打开 **已安装** 旁的 **发现** 标签，点击 **添加索引源**。
-3. 填入本仓库地址：
-   ```text
-   https://github.com/ZRL4142142/dsh-plugin-trove
-   ```
-   DSH 会把它当作 Git 索引源，自动读取默认分支根目录的 `index.json`。
-4. 搜索插件、选择版本并确认安装。
 
 网络能直接访问 GitHub raw 时，也可以填：
 
@@ -24,7 +29,7 @@
 https://raw.githubusercontent.com/ZRL4142142/dsh-plugin-trove/main/index.json
 ```
 
-每个版本都固定到具体的 Git 提交或精确的 npm 版本，不跟随分支或标签漂移。索引中的插件由各自的作者维护，并遵循各自的许可证（见各插件仓库）。
+索引中的插件由各自的作者维护，并遵循各自的许可证（见各插件仓库）。
 
 ## 目录条目
 
