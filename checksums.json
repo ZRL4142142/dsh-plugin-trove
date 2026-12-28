@@ -1,0 +1,175 @@
+{
+  "schema": "dsh-plugin-trove/checksums/1",
+  "algorithm": "dsh-plugin-tree-v1",
+  "generatedAt": "2026-12-28T13:54:35.916Z",
+  "entries": {
+    "clearai-dsh@0.6.0": {
+      "sha256": "7df4996e432270050214f5a57e08f4b8431bfb276f51eee8f6d6d08a0c17a9fa",
+      "md5": "f7a921cb653c5e7a4a472a48b90a1e74",
+      "files": 1830,
+      "bytes": 84978968,
+      "source": "https://codeload.github.com/Clearailhc/clearai-dsh/tar.gz/9e12d68521e7f14bae7efef72b867931b8b878bf"
+    },
+    "dsh-antigravity-preset@0.8.9": {
+      "sha256": "229ccdd82006f9dc88102a23b89004b8b361ef80fa600edb4ec3a22f90909a12",
+      "md5": "bc4de515fc118c00983388f1e9e7d4e2",
+      "files": 35,
+      "bytes": 1745559,
+      "source": "https://codeload.github.com/DawnFz/dsh-antigravity-preset/tar.gz/f6e46ffd0f5be563e888638cdd11a807c4d8f951"
+    },
+    "dsh-preset-big-fat-whale-maid-adaptive@3.3.0": {
+      "sha256": "ee0410a81265bc0818c9f82fb4cedc822dcab69acc878f2b2273997dab21157e",
+      "md5": "fad78647a2d83b82159ad793b6ba4041",
+      "files": 64,
+      "bytes": 540920,
+      "source": "https://codeload.github.com/CanaryJing/dsh-big-fat-whale-maid-adaptive/tar.gz/35b7aac82471f522b4707655667849a8bd7c3622"
+    },
+    "dsh-free-mode@1.3.2": {
+      "sha256": "49e8a329b6fc1096a712ba3e91bdd490bf53caee529beab3379268ca94249e5c",
+      "md5": "12749cda5dff3c50398b5bcb6bc7e03a",
+      "files": 10,
+      "bytes": 42249,
+      "source": "https://codeload.github.com/codesensi/dsh-free-mode/tar.gz/4581456926e2ea87b1fb4e607e8062ca98488fd1"
+    },
+    "@anonyjcy/dsh-j-space@2.1.0": {
+      "sha256": "996317ee4190f96e040f86af1845effebbaf6476a9600ff6b5dde10802b23442",
+      "md5": "15b7a3a39a93ec86897543cbf335205a",
+      "files": 92,
+      "bytes": 984053,
+      "source": "https://codeload.github.com/AnonyJcy/dsh-j-space/tar.gz/3a9fa9172d4af9aa8ac3f0a501165bf57ba86666"
+    },
+    "dsh-preset-deep@0.2.0": {
+      "sha256": "c2d385a56d033d15eb531f60620a48bfb48cb984e669fbefcf5ca91cede5356b",
+      "md5": "b5e7becd5188c057a72d211f2443e962",
+      "files": 28,
+      "bytes": 164725,
+      "source": "https://codeload.github.com/anticbv/dsh-preset-deep/tar.gz/22c628969c4ef631781c9e1284d63284c77dd2ed"
+    },
+    "dsh-pure-chat@0.1.1": {
+      "sha256": "13f8e971795f1ec471d4a284f9d7bb51e720f5deeff92358828c116e3437137f",
+      "md5": "ca7ac73289ff7422711dfe9dca91b151",
+      "files": 12,
+      "bytes": 90790,
+      "source": "https://codeload.github.com/BlueSkyMicha/dsh-pure-chat/tar.gz/85f8b97a4c5637845708c8ebd1d32ab472eeec3a"
+    },
+    "@agint/host@0.34.4": {
+      "sha256": "dfd84d6bd8ecb25f5dbbd0c9903c53454ae08549c53a233b5d0fdd4ea2b7a68f",
+      "md5": "6657b41b31415ea1135dca9524932a47",
+      "files": 1628,
+      "bytes": 18427481,
+      "source": "https://codeload.github.com/Anmulzhao/DSH-AGINT/tar.gz/ca222e632b8e20245af70ea57c1fa3fcb5ed46fd"
+    },
+    "dsh-harness2@0.1.1": {
+      "sha256": "1f2d9de0e10c80fd0e4abb6579b284d5ff098d151a6fefed689690ea021d033e",
+      "md5": "bab5d08546990ba1a3c47657835dc889",
+      "files": 28,
+      "bytes": 181046,
+      "source": "https://codeload.github.com/Asiu-x/dsh-harness2/tar.gz/55ddce2a0693e4dc055d251e1f8d9023f6fad623"
+    },
+    "@camiletf/dsh-plugin-muse-chat@0.201.0": {
+      "sha256": "34584927d6e9c7cb84e9e973e1503e30fa20e92d9325ea6b9e03239172bc3bfd",
+      "md5": "9676da337ecb54b0eadee65704ce9280",
+      "files": 187,
+      "bytes": 2758922,
+      "source": "https://codeload.github.com/camiletf/dsh-plugin-muse-chat/tar.gz/6191be97dd0158510c1145e57d7fb4872b6c099c"
+    },
+    "dsh-rsi@1.13.0": {
+      "sha256": "8411efc3177d62d1546e8d6bdfac899fd2102a61ec77fbb1103c677965d6ea88",
+      "md5": "fcca4b8687539349c978e3f38b85a1ca",
+      "files": 41,
+      "bytes": 504347,
+      "source": "https://codeload.github.com/Bert0000000000/dsh-rsi/tar.gz/97fe00f70fef5ac658134c4c0a52f285948cab52"
+    },
+    "@local/dsh-bot@0.11.0": {
+      "sha256": "3002d5b6931245dd230c2f19e3e86247ad069513e9cf9ca5b30c6231f688b001",
+      "md5": "0e7bc34f26d48cb3d5657613a5b1460a",
+      "files": 22,
+      "bytes": 1439174,
+      "source": "https://codeload.github.com/alexbu512/milancat-bot/tar.gz/83aa77ac856dd2a56092bd7d644ff6d0153e933b"
+    },
+    "dsh-world@0.9.8": {
+      "sha256": "219ee39809d12232a430be4056ceabe49d3469e399d89ef150dd0d56517ebe97",
+      "md5": "45450be5ef8a3c1a235de500b502e38b",
+      "files": 248,
+      "bytes": 12979621,
+      "source": "https://codeload.github.com/chenkezhen480/dsh-world/tar.gz/41a1b7f4cb6bc9f95bd7b735af62e3c714e21844"
+    },
+    "dsh-companion-lab@0.9.0": {
+      "sha256": "371eccb28ff138664c0f1d253e46f541b04b17b96bf6b0e88c2bd61453b76a42",
+      "md5": "83181556fb5034cb7e0acfafab5087f9",
+      "files": 110,
+      "bytes": 2500573,
+      "source": "https://registry.npmjs.org/dsh-companion-lab/-/dsh-companion-lab-0.9.0.tgz"
+    },
+    "dsh-advisor-flow@0.2.1": {
+      "sha256": "90c49fb4546d30aa553a07bed5d1d4c87208f585d3db49ac6dea2cbf97975e43",
+      "md5": "a207251a85cb2a846e5461e3567080a8",
+      "files": 205,
+      "bytes": 5877579,
+      "source": "https://codeload.github.com/ccll/dsh-advisor-flow/tar.gz/8111323f486bb9c4eab4ca4b0e5951f712eadd1d"
+    },
+    "dsh-ef-heartbeat@0.1.3": {
+      "sha256": "0f3cf3759401c5a4cf28ee40718f58670f2ae6de8a6c02ac4f5cd4c0d630a926",
+      "md5": "bf1606468ec3e7b805db87e895be3ec4",
+      "files": 6,
+      "bytes": 15205,
+      "source": "https://codeload.github.com/changjiang91/dsh-ef-heartbeat/tar.gz/ee658c95d65e5d0ae58daa991e3f4db1679a865a"
+    },
+    "dsh-fishball-bundle@1.3.0": {
+      "sha256": "9525bc03e202e9911eec3b89a33f3dbed69b9fc4d6589ffd8b8569561a3d3e0c",
+      "md5": "6ed3698f64c7d1b84f2b012296fda55d",
+      "files": 12,
+      "bytes": 157860,
+      "source": "https://codeload.github.com/Arrosam/dsh-fishball/tar.gz/f9f01373faf07b01c27de41c68d3752391ba1374"
+    },
+    "dsh-progress-nudge@0.3.2": {
+      "sha256": "e6bb145ca3c4d9d098641b5cb2735fe3a66c425593e315f96553a2b5b24d9783",
+      "md5": "21f26be75ccf3e379219c45ef9d64a05",
+      "files": 15,
+      "bytes": 314144,
+      "source": "https://codeload.github.com/buaaflyaway/dsh-progress-nudge/tar.gz/76fb0f4aa79bd660a20ed33d79e4afcfc8d08220"
+    },
+    "dsh-turbo@0.2.4": {
+      "sha256": "6dfc1a511a0fc7618f5edb76d4a405db475012a816609da278149ca12141f545",
+      "md5": "7bc37bd1cfaea410aedb2caad0a2f0a1",
+      "files": 61,
+      "bytes": 811466,
+      "source": "https://codeload.github.com/burning-frappuccino/dsh-turbo/tar.gz/e47d8b787544fff5dcea65beb53f21bed4348fb1"
+    },
+    "dsh-answer-reviewer@0.7.7": {
+      "sha256": "9898ae66188adc1928e24922b4046f43966ed04422b600a8a63bbfad5c5c2a7a",
+      "md5": "0e35d361e68d6eb8ed8c8c7775beb38b",
+      "files": 16,
+      "bytes": 223159,
+      "source": "https://codeload.github.com/bycall/dsh-answer-reviewer/tar.gz/9bb5e2abc83ab282be206619f03ebc133e95031a"
+    },
+    "dsh-quality-review@0.1.0": {
+      "sha256": "da9c192a767e0e0c2b6839be6f1af6218ec921b69694026cf6d19005e6a29e12",
+      "md5": "22e1b5a5fb6373553f38fbc8913723bd",
+      "files": 29,
+      "bytes": 99007,
+      "source": "https://codeload.github.com/CAI-MH/dsh-quality-review/tar.gz/7c5a67ddc76e91d2a87725fabb23a04b80370f3b"
+    },
+    "@benrong/dsh-prompt-polish@0.2.6": {
+      "sha256": "6a452f05a588d65c5c24bffd7f2caf65ae6804016ada8514d6f0eecba3f80d43",
+      "md5": "886242c9ae95906a73a58ead1a3a440a",
+      "files": 28,
+      "bytes": 384456,
+      "source": "https://codeload.github.com/benrong2048-boop/dsh-prompt-polish/tar.gz/dbf87712814722600affa9342064f4e4f44ecca4"
+    },
+    "dsh-plugin-integrity-guard@0.1.0": {
+      "sha256": "edb2206716c18d9c36a18db2022d8a9c1cbf22628c18b62d5f00ec612609346f",
+      "md5": "9526e8952fcdb486e0b99e35b7a3fd04",
+      "files": 15,
+      "bytes": 50593,
+      "source": "https://codeload.github.com/ZRL4142142/dsh-plugin-integrity-guard/tar.gz/210ef69cdcb79b3d3765c306b27e0e46b5a23f35"
+    },
+    "dshmarket@1.89.1": {
+      "sha256": "bc730bf0f865503cac5f108462bc26fb06a64e14007143a36b646f12fba9adcf",
+      "md5": "dbc678ed3250b437de83d12aadb57f6c",
+      "files": 588,
+      "bytes": 24115127,
+      "source": "https://codeload.github.com/dsh-market/dsh-market/tar.gz/8141fac4547d7adec581ca761b2b35df9aee7b3f"
+    }
+  }
+}
