@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
+language: zh-CN
+
+reviews:
+  profile: chill
+  high_level_summary: true
+  review_status: true
+  collapse_walkthrough: true
+  sequence_diagrams: false
+  poem: false
+  auto_review:
+    enabled: true
+    auto_incremental_review: true
+    drafts: false
+  path_filters:
+    - "!index.json"
+    - "!package-lock.json"
+    - "!node_modules/**"
+  path_instructions:
+    - path: "sources.json"
+      instructions: |
+        检查条目是否重复，category 与 labels 是否已在 sources.json 顶层声明，
+        title 与 description 是否同时包含 zh 和 en，以及简介是否与仓库实际用途一致。
+    - path: "scripts/**"
+      instructions: |
+        保持构建与校验脚本轻量；脚本只能读取仓库与公开元数据，
+        不得安装或执行被收录插件的代码，也不得读取或输出任何凭据。
+
+chat:
+  auto_reply: true
