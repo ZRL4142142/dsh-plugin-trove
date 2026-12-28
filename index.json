@@ -212,6 +212,13 @@
           "en": "GitHub stars"
         },
         "order": "desc"
+      },
+      "npm_weekly_downloads": {
+        "title": {
+          "zh": "npm 周下载量",
+          "en": "npm weekly downloads"
+        },
+        "order": "desc"
       }
     }
   },
@@ -239,7 +246,8 @@
           "research"
         ],
         "sortKeys": {
-          "github_stars": 647
+          "github_stars": 647,
+          "npm_weekly_downloads": 666
         }
       },
       "versions": [
@@ -280,7 +288,8 @@
           "multi-agent"
         ],
         "sortKeys": {
-          "github_stars": 10
+          "github_stars": 10,
+          "npm_weekly_downloads": 749
         }
       },
       "versions": [
@@ -358,7 +367,8 @@
           "agent-preset"
         ],
         "sortKeys": {
-          "github_stars": 19
+          "github_stars": 19,
+          "npm_weekly_downloads": 645
         }
       },
       "versions": [
@@ -399,7 +409,8 @@
           "reasoning"
         ],
         "sortKeys": {
-          "github_stars": 6
+          "github_stars": 6,
+          "npm_weekly_downloads": 515
         }
       },
       "versions": [
@@ -440,7 +451,8 @@
           "research"
         ],
         "sortKeys": {
-          "github_stars": 8
+          "github_stars": 8,
+          "npm_weekly_downloads": 245
         }
       },
       "versions": [
@@ -481,7 +493,8 @@
           "chat"
         ],
         "sortKeys": {
-          "github_stars": 2
+          "github_stars": 2,
+          "npm_weekly_downloads": 104
         }
       },
       "versions": [
@@ -519,7 +532,8 @@
           "memory"
         ],
         "sortKeys": {
-          "github_stars": 13
+          "github_stars": 13,
+          "npm_weekly_downloads": 631
         }
       },
       "versions": [
@@ -597,7 +611,8 @@
           "chat"
         ],
         "sortKeys": {
-          "github_stars": 0
+          "github_stars": 0,
+          "npm_weekly_downloads": 179
         }
       },
       "versions": [
@@ -716,20 +731,21 @@
           "messaging"
         ],
         "sortKeys": {
-          "github_stars": 703
+          "github_stars": 705,
+          "npm_weekly_downloads": 7501
         }
       },
       "versions": [
         {
-          "version": "0.9.7",
-          "publishTimestamp": 1798220960,
+          "version": "0.9.8",
+          "publishTimestamp": 1798459512,
           "source": {
             "type": "git",
             "url": "https://github.com/chenkezhen480/dsh-world",
-            "commit": "0c41d995edd952244d657ef81a8a49b0f98a8fa8"
+            "commit": "41a1b7f4cb6bc9f95bd7b735af62e3c714e21844"
           },
           "engines": {
-            "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0 || >=0.3.0-rc.1 <0.4.0-0"
+            "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0 || >=0.3.0-rc.1 <0.4.0-0 || >=0.4.0-rc.1 <0.5.0-0"
           }
         }
       ]
@@ -756,7 +772,8 @@
           "companion"
         ],
         "sortKeys": {
-          "github_stars": 1
+          "github_stars": 1,
+          "npm_weekly_downloads": 514
         }
       },
       "versions": [
@@ -831,7 +848,8 @@
           "heartbeat"
         ],
         "sortKeys": {
-          "github_stars": 0
+          "github_stars": 0,
+          "npm_weekly_downloads": 213
         }
       },
       "versions": [
@@ -869,7 +887,8 @@
           "automation"
         ],
         "sortKeys": {
-          "github_stars": 7
+          "github_stars": 7,
+          "npm_weekly_downloads": 442
         }
       },
       "versions": [
@@ -910,7 +929,8 @@
           "workflow"
         ],
         "sortKeys": {
-          "github_stars": 3
+          "github_stars": 3,
+          "npm_weekly_downloads": 456
         }
       },
       "versions": [
@@ -950,7 +970,8 @@
           "workflow"
         ],
         "sortKeys": {
-          "github_stars": 10
+          "github_stars": 10,
+          "npm_weekly_downloads": 76
         }
       },
       "versions": [
@@ -987,7 +1008,8 @@
           "quality"
         ],
         "sortKeys": {
-          "github_stars": 13
+          "github_stars": 13,
+          "npm_weekly_downloads": 245
         }
       },
       "versions": [
@@ -1061,7 +1083,8 @@
           "prompt"
         ],
         "sortKeys": {
-          "github_stars": 18
+          "github_stars": 18,
+          "npm_weekly_downloads": 456
         }
       },
       "versions": [
@@ -1142,17 +1165,18 @@
           "market"
         ],
         "sortKeys": {
-          "github_stars": 15641
+          "github_stars": 15656,
+          "npm_weekly_downloads": 365108
         }
       },
       "versions": [
         {
           "version": "1.89.1",
-          "publishTimestamp": 1798372363,
+          "publishTimestamp": 1798464627,
           "source": {
             "type": "git",
             "url": "https://github.com/dsh-market/dsh-market",
-            "commit": "22362b643ed14db31e3d9c651cfdfacafed0cbb2"
+            "commit": "8141fac4547d7adec581ca761b2b35df9aee7b3f"
           },
           "engines": {
             "dsh": ">=0.1.0-rc.7"
